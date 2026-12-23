@@ -8,6 +8,8 @@ Plain HTML and CSS, with no build step, no cookies, no analytics and no external
 index.html                     home: promises, apps, contact
 ticktocktime/                  Tick Tock Time app page
 ticktocktime/privacy/          Tick Tock Time privacy policy (linked from Google Play / App Store)
+numbersonline/                 Numbers On Line app page
+numbersonline/privacy/         Numbers On Line privacy policy
 assets/                        site.css, logo.svg, app icons
 CNAME                          custom domain (kidlees.com)
 ```
